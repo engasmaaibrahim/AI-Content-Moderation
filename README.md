@@ -46,7 +46,7 @@ This project provides an interactive **Streamlit-based application** that modera
 
 * `models/`: trained model + tokenizer
 * `data/`: dataset
-* `notebooks/`: training notebook
+* `cnn_model.ipynb`: training notebook
 * `app.py`: main application
 
 
