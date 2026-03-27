@@ -85,4 +85,4 @@ GROQ_API_KEY=your_api_key
 
 ## Author
 
-Asmaa Ibrahim Moussa
+**Asmaa Ibrahim** AI & Machine Learning Engineer
